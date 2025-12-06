@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #3A643B;
+  --color-secondary: #FFF7E2;
+  --color-accent: #2F5233;
+
+  --font-display: "Playfair Display", serif;
+  --font-sans: "Work Sans", sans-serif;
+}
+
+body {
+  background-color: var(--color-secondary);
+  font-family: var(--font-sans);
+  color: #1A1A1A;
+}
+
+@keyframes float {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+.animate-float-delayed {
+  animation: float 3s ease-in-out infinite;
+  animation-delay: 1.5s;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-scroll {
+  animation: scroll 30s linear infinite;
+}
